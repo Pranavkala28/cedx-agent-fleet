@@ -1,0 +1,20 @@
+{
+  "case_id": "CEDX-24607F",
+  "record_id": "REC-009",
+  "agent": "worker",
+  "prompt_version": "worker-v1",
+  "response": {
+    "record_id": "REC-009",
+    "delivered_fields": {
+      "record_id": "REC-009",
+      "owner": "i.rossi",
+      "category": "ONBOARDING",
+      "amount": 4600.0,
+      "deadline": "2026-07-30",
+      "summary": "ONBOARDING request for i.rossi with amount 4600.0 due on 2026-07-30.",
+      "recommendation": "Proceed with standard processing. Record passed orchestration checks and is ready for verification."
+    }
+  },
+  "response_hash": "sha256:2d17fb9c7ba60318d6eb9a4b28eb4f711c62aa9b65067e4b57d11690699c2317",
+  "delivered_fields_hash": "sha256:b0d1bd9fa83b5c32830a99f31b5882193a7574d7db7f0208a5fab76f53ec574a"
+}

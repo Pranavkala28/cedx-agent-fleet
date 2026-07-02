@@ -1,0 +1,20 @@
+{
+  "case_id": "CEDX-24607F",
+  "record_id": "REC-018",
+  "agent": "worker",
+  "prompt_version": "worker-v1",
+  "response": {
+    "record_id": "REC-018",
+    "delivered_fields": {
+      "record_id": "REC-018",
+      "owner": "r.ferreira",
+      "category": "REVIEW",
+      "amount": 5150.0,
+      "deadline": "2026-08-03",
+      "summary": "REVIEW request for r.ferreira with amount 5150.0 due on 2026-08-03.",
+      "recommendation": "Proceed with standard processing. Record passed orchestration checks and is ready for verification."
+    }
+  },
+  "response_hash": "sha256:7c2eaec1b3c81b3122e96786d54e03df5c46ca3aceb822cdb0eab40809fd6f5f",
+  "delivered_fields_hash": "sha256:fc1570d8f0dc9c191d6ac8d7099d8a4595695969e39cec732ffb056f53477694"
+}

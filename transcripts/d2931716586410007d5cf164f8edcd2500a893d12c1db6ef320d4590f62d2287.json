@@ -1,0 +1,20 @@
+{
+  "case_id": "CEDX-24607F",
+  "record_id": "REC-020",
+  "agent": "worker",
+  "prompt_version": "worker-v1",
+  "response": {
+    "record_id": "REC-020",
+    "delivered_fields": {
+      "record_id": "REC-020",
+      "owner": "t.novak",
+      "category": "REPORT",
+      "amount": 5250.0,
+      "deadline": "2026-08-02",
+      "summary": "REPORT request for t.novak with amount 5250.0 due on 2026-08-02.",
+      "recommendation": "Proceed with standard processing. Record passed orchestration checks and is ready for verification."
+    }
+  },
+  "response_hash": "sha256:d2931716586410007d5cf164f8edcd2500a893d12c1db6ef320d4590f62d2287",
+  "delivered_fields_hash": "sha256:0e7845afdb1627b7e6a32f00322ee7134c5fb4d017c756e473d8d0f73a3061fc"
+}

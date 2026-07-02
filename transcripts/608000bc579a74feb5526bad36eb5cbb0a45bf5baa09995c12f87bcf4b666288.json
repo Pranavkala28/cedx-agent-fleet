@@ -1,0 +1,20 @@
+{
+  "case_id": "CEDX-24607F",
+  "record_id": "REC-004",
+  "agent": "worker",
+  "prompt_version": "worker-v1",
+  "response": {
+    "record_id": "REC-004",
+    "delivered_fields": {
+      "record_id": "REC-004",
+      "owner": "d.kapoor",
+      "category": "REPORT",
+      "amount": 6100.0,
+      "deadline": "2026-08-01",
+      "summary": "REPORT request for d.kapoor with amount 6100.0 due on 2026-08-01.",
+      "recommendation": "Proceed with standard processing. Record passed orchestration checks and is ready for verification."
+    }
+  },
+  "response_hash": "sha256:608000bc579a74feb5526bad36eb5cbb0a45bf5baa09995c12f87bcf4b666288",
+  "delivered_fields_hash": "sha256:679a90f0b212adfcec3061ad1d9f8def499dc35a49b5621713e35228aac7850e"
+}
