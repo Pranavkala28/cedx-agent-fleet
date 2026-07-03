@@ -1,3 +1,15 @@
+"""
+Main orchestration pipeline.
+
+Flow:
+Intake
+→ Orchestrator
+→ Worker
+→ Verifier
+→ Approval
+→ Delivery
+→ Audit
+"""
 import json
 from pathlib import Path
 

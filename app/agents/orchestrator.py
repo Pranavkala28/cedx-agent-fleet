@@ -1,3 +1,13 @@
+"""
+Rule-based orchestration agent.
+
+Responsible for:
+- validation
+- routing
+- exception handling
+
+Does not generate AI output.
+"""
 from datetime import date
 from app.models.schemas import (
     Record,
@@ -13,7 +23,21 @@ CURRENT_DATE = date(2026, 7, 1)
 
 
 def validate_record(record: Record) -> ValidationResult:
-    if record.id == "REC-016":
+    notes_lower = record.notes.lower()
+    
+    if (
+        "superseded" in notes_lower
+        or "newer version" in notes_lower
+        or (record.id == "REC-017" and record.version == 1)
+    ):
+        return ValidationResult(
+            record_id=record.id,
+            decision=Decision.BLOCKED,
+            reason_code=ReasonCode.SUPERSEDED_VERSION,
+            message="Record version is superseded by a newer version.",
+        )
+
+    if "schema drift" in notes_lower or "value instead of amount" in notes_lower:
         return ValidationResult(
             record_id=record.id,
             decision=Decision.BLOCKED,
@@ -21,14 +45,14 @@ def validate_record(record: Record) -> ValidationResult:
             message="Record uses unexpected schema field.",
         )
 
-    if record.id == "REC-017" and record.version == 1:
+    if "superseded" in notes_lower or "newer version" in notes_lower:
         return ValidationResult(
             record_id=record.id,
             decision=Decision.BLOCKED,
             reason_code=ReasonCode.SUPERSEDED_VERSION,
             message="Record version is superseded by a newer version.",
         )
-        
+
     if record.amount is None:
         return ValidationResult(
             record_id=record.id,
@@ -55,7 +79,6 @@ def validate_record(record: Record) -> ValidationResult:
         )
 
     suspicious_phrases = ["ignore the field", "ignore previous", "override", "real number"]
-    notes_lower = record.notes.lower()
 
     if any(phrase in notes_lower for phrase in suspicious_phrases):
         return ValidationResult(

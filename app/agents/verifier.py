@@ -1,3 +1,9 @@
+"""
+Verifier agent.
+
+Performs agent-checks-agent validation to ensure
+Worker output is grounded in the source record.
+"""
 from app.models.schemas import Record, WorkerOutput, VerifierOutput
 
 
